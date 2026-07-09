@@ -3,3 +3,6 @@ inheritance: true
 reviews:
   auto_review:
     drafts: true
+    ignore_title_keywords:
+      - "chore: release"
+      - "chore(main): release"
